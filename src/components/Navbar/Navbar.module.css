@@ -1,0 +1,24 @@
+.navbar{
+    background-color: #161616 !important;
+    height: 85px;
+    
+}
+.navItem{
+    color:#a1a1a1 ;
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 5px;
+}
+.navItem:hover{
+    color :white;
+}
+.border{
+    border-radius: 25px;
+    border: #262626 solid 1px;
+    padding:4px 15px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
